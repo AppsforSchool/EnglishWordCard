@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "BIZ UDGothic", sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+#header-title {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+#login-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#login-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#login-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.login-subtitle {
+  font-size: 0.8rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #ddd;
+}
+
+#to-pc {
+    display: block;
+}
+#to-sp {
+  display: none;
+}
+
+#mail-address,
+#password {
+  font-family: "BIZ UDGothic", sans-serif;
+  font-weight: 700;
+  font-size: 1.0rem;
+  
+  width: 100%;
+  max-width: 300px;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#mail-address:hover,
+#password:hover {
+  border-color: #999;
+}
+
+#mail-address:focus,
+#password:focus {
+  border-color: #E58339;
+  box-shadow: 0 0 0 4px rgba(229, 131, 57, 0.25);
+  outline: none;
+}
+
+#mail-address::placeholder,
+#password::placeholder {
+  color: #999;
+  opacity: 1;
+  font-weight: 700;
+}
+
+#login-button {
+  font-family: "BIZ UDGothic", sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  
+  width: 100%;
+  max-width: 300px;
+  padding: 12px 20px;
+  margin: 20px 0 10px 0;
+  text-align: center;
+  cursor: pointer;
+  display: block;
+  box-sizing: border-box;
+
+  background-color: #E58339;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(229, 131, 57, 0.25);
+
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.1s ease;
+}
+
+#login-button:disabled {
+  background-color: #ccc;
+  box-shadow: none;
+}
+
+#error-message {
+  font-size: 0.8rem;
+  color: red;
+}
+
+@media (max-width: 600px) {
+  .game-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  #to-pc {
+    display: none;
+  }
+  #to-sp {
+    display: block;
+  }
+}

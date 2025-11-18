@@ -1,0 +1,42 @@
+<html lang="ja">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>英単語の暗記</title>
+  <meta name="apple-mobile-web-app-capable" content="yes"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+
+</head>
+  
+<body>
+  <header class="game-header">
+    <p id="header-title">英単語の暗記</p>
+  </header>
+  
+  <main>
+    <div id="login-container">
+      <p id="login-title">ログイン</p>
+      <p class="login-subtitle" id="to-pc">このサイトを利用するには、ログインが必要です。</p>
+      <p class="login-subtitle" id="to-sp">このサイトを利用するには、<br>ログインが必要です。</p>
+      
+      <div id="login-input">
+        <input type="email" id="mail-address" placeholder="メールアドレス">
+        <input type="password" id="password" placeholder="パスワード">
+        
+        <button type="submit" id="login-button" disabled="true">ログイン</button>
+        <p id="error-message"></p>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+  </footer>
+  
+  <script type="module" src="script.js"></script>
+  </html>
